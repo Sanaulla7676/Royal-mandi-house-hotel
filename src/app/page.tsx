@@ -2,16 +2,20 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { motion } from "framer-motion";
-import { Calendar, BedDouble, Utensils, Star, ShieldCheck, Flame, ArrowRight, Eye } from "lucide-react";
+import { motion, Variants } from "framer-motion";
+import { Calendar, BedDouble, Utensils, Star, ShieldCheck, Flame, ArrowRight } from "lucide-react";
 import { formatPrice } from "@/lib/utils";
 
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" } },
+  visible: { 
+    opacity: 1, 
+    y: 0, 
+    transition: { duration: 0.8, ease: "easeOut" } 
+  },
 };
 
-const staggerContainer = {
+const staggerContainer: Variants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
