@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { useState } from "react";
+
 import Image from "next/image";
 import { useCart } from "@/context/CartContext";
 import { Search, ShoppingBag, Plus, Minus, Trash2, Check, Sparkles } from "lucide-react";
@@ -62,12 +62,7 @@ const menuData = [
 ];
 
 export default function MenuPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    // If accessed directly on `/menu`, redirect to `/#menu` on homepage
-    router.replace("/#menu");
-  }, [router]);
 
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState("");

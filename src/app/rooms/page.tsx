@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import { useRouter } from "next/navigation";
+import { useState } from "react";
+
 import Image from "next/image";
 import { BedDouble } from "lucide-react";
 import { formatPrice } from "@/lib/utils";
@@ -35,11 +35,7 @@ const suites = [
 ];
 
 export default function RoomsPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    router.replace("/#rooms");
-  }, [router]);
 
   const [selectedSuite, setSelectedSuite] = useState<string | null>(null);
 

@@ -1,14 +1,10 @@
 "use client";
 
-import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+
+
 
 export default function AboutPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    router.replace("/#about");
-  }, [router]);
 
   return (
     <div className="min-h-screen bg-[#020202] pt-28 pb-16 px-4 sm:px-6 lg:px-8 font-sans">

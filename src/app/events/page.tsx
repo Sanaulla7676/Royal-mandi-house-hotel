@@ -1,16 +1,12 @@
 "use client";
 
-import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+
+
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
 
 export default function EventsPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    router.replace("/#events");
-  }, [router]);
 
   return (
     <div className="min-h-screen bg-[#020202] pt-28 pb-16 px-4 sm:px-6 lg:px-8 font-sans">

@@ -1,15 +1,11 @@
 "use client";
 
-import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+
+
 import { MapPin, Phone, Mail } from "lucide-react";
 
 export default function ContactPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    router.replace("/#contact");
-  }, [router]);
 
   return (
     <div className="min-h-screen bg-[#020202] pt-28 pb-16 px-4 sm:px-6 lg:px-8 font-sans">

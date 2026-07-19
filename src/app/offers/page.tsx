@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+
+
 import Link from "next/link";
 import { Sparkles, Gift, Flame } from "lucide-react";
 import { formatPrice } from "@/lib/utils";
@@ -24,11 +24,7 @@ const comboOffers = [
 ];
 
 export default function OffersPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    router.replace("/#offers");
-  }, [router]);
 
   return (
     <div className="min-h-screen bg-[#020202] pt-28 pb-16 px-4 sm:px-6 lg:px-8 font-sans">

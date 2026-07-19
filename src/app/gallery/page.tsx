@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect } from "react";
-import { useRouter } from "next/navigation";
+
+
 import Image from "next/image";
 
 const galleryImages = [
@@ -14,11 +14,7 @@ const galleryImages = [
 ];
 
 export default function GalleryPage() {
-  const router = useRouter();
 
-  useEffect(() => {
-    router.replace("/#gallery");
-  }, [router]);
 
   return (
     <div className="min-h-screen bg-[#020202] pt-28 pb-16 px-4 sm:px-6 lg:px-8 font-sans">
