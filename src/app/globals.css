@@ -1,66 +1,61 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
 
 @layer base {
   :root {
-    --background: 240 10% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 240 10% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 240 10% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 43 80% 55%; /* Warm Gold */
-    --primary-foreground: 240 5.9% 10%;
-    --secondary: 240 3.7% 15.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 240 3.7% 15.9%;
-    --muted-foreground: 240 5% 64.9%;
-    --accent: 43 80% 55%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
+    --background: 36 30% 97%; /* #FAF7F2 Warm Cream */
+    --foreground: 20 20% 10%; /* #1F1A17 Dark Charcoal */
+    --card: 0 0% 100%;        /* #FFFFFF Pure White */
+    --card-foreground: 20 20% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 20% 10%;
+    --primary: 34 38% 53%;    /* #B38E5D Warm Gold Accent */
+    --primary-foreground: 36 30% 97%;
+    --secondary: 30 12% 93%;  /* #EBE5DF Soft Gray-Beige */
+    --secondary-foreground: 20 20% 10%;
+    --muted: 30 8% 50%;       /* #8A8480 Muted Gray */
+    --muted-foreground: 30 8% 50%;
+    --accent: 34 38% 53%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 3.7% 15.9%;
-    --input: 240 3.7% 15.9%;
-    --ring: 43 80% 55%;
-    --radius: 0.5rem;
+    --border: 30 12% 90%;
+    --input: 30 12% 90%;
+    --ring: 34 38% 53%;
+    --radius: 0.75rem; /* Elegant rounded card corners */
   }
 }
 
 body {
-  background-color: #050505;
-  color: #f5f5f5;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #FAF7F2;
+  color: #1F1A17;
+  font-family: var(--font-sans), system-ui, sans-serif;
   overflow-x: hidden;
 }
 
-/* Luxury Dark Glassmorphism utility */
-.glass-panel {
-  background: rgba(10, 10, 10, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(197, 160, 89, 0.15); /* Soft gold-accented borders */
+/* Luxury Soft Shadows */
+.luxury-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EBE5DF;
+  box-shadow: 0 10px 30px -15px rgba(31, 26, 23, 0.05);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.glass-panel-hover:hover {
-  background: rgba(15, 15, 15, 0.85);
-  border-color: rgba(197, 160, 89, 0.3);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+.luxury-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -15px rgba(179, 142, 93, 0.12);
+  border-color: #B38E5D;
 }
 
-/* Elegant radial gradients for a luxury glow */
-.gold-glow {
-  box-shadow: 0 0 30px rgba(197, 160, 89, 0.15);
-}
-
-/* Custom scrollbar matching the dark theme */
+/* Custom scrollbar matching the light theme */
 ::-webkit-scrollbar {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #050505;
+  background: #FAF7F2;
 }
 ::-webkit-scrollbar-thumb {
-  background: #c5a059;
+  background: #B38E5D;
   border-radius: 3px;
 }

@@ -1,6 +1,24 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "@/app/globals.css";
 import Navbar from "@/components/common/Navbar";
+import Footer from "@/components/common/Footer";
+import WhatsAppButton from "@/components/common/WhatsAppButton";
+import { CartProvider } from "@/context/CartContext";
+
+// 1. Import optimized Google Fonts matching the screenshot
+import { Marcellus, Poppins } from "next/font/google";
+
+const serifFont = Marcellus({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-serif",
+});
+
+const sansFont = Poppins({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-sans",
+});
 
 export const metadata: Metadata = {
   title: "Royal Mandi House | Premium Arabic Dining & Stay",
@@ -14,12 +32,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased bg-royal-dark text-foreground min-h-screen">
-        <Navbar />
-        {/* Padding-top ensures page contents aren't covered by the absolute floating Navbar */}
-        <main className="pt-20">
-          {children}
-        </main>
+      <body className={`${serifFont.variable} ${sansFont.variable} antialiased bg-royal-lightBg text-royal-charcoal min-h-screen flex flex-col font-sans`}>
+        <CartProvider>
+          <Navbar />
+          <main className="flex-grow pt-20">
+            {children}
+          </main>
+          <Footer />
+          <WhatsAppButton />
+        </CartProvider>
       </body>
     </html>
   );

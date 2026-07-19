@@ -8,20 +8,26 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        serif: ["var(--font-serif)", "serif"], // Marcellus/Cormorant
+        sans: ["var(--font-sans)", "sans-serif"], // Poppins
+      },
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
         royal: {
-          dark: "#050505",
-          charcoal: "#0F0F0F",
-          gold: "#C5A059",
-          "gold-light": "#E5C583",
-          bronze: "#8C6A30",
+          lightBg: "#FAF7F2",   // Ivory Background
+          whiteCard: "#FFFFFF", // Crisp Card elements
+          gold: "#B38E5D",      // Warm Brass/Gold
+          goldLight: "#D5B990", // Softer highlight gold
+          charcoal: "#1F1A17",  // High-end dark typography
+          mutedGray: "#8A8480", // Secondary labels
+          borderGray: "#EBE5DF" // Gentle card separators
         },
       },
       backgroundImage: {
-        "gold-gradient": "linear-gradient(135deg, #C5A059 0%, #8C6A30 100%)",
-        "dark-gradient": "linear-gradient(180deg, #0A0A0A 0%, #020202 100%)",
+        "gold-gradient": "linear-gradient(135deg, #B38E5D 0%, #9B7C4C 100%)",
+        "soft-gradient": "linear-gradient(180deg, #FFFFFF 0%, #FAF7F2 100%)",
       },
     },
   },
